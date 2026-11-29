@@ -109,6 +109,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 083 | Longest Palindromic Subsequence                         | `day-083` | ✅ Completed |
 | 084 | Distinct Subsequences                                   | `day-084` | ✅ Completed |
 | 085 | Wildcard Matching                                       | `day-085` | ✅ Completed |
+| 086 | Assign Cookies                                          | `day-086` | ✅ Completed |
 
 ## How to Run a Solution
 

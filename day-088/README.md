@@ -4,7 +4,7 @@ You are given an integer array `nums`. You are initially positioned at the array
 
 Return `true` if you can reach the **last index** (`nums.length - 1`), or `false` otherwise.
 
-**Crucial Requirement:** A top-down recursive search or bottom-up 1D DP approach checks every reachable landing spot from each index, resulting in $O(N^2)$ time complexity. Instead, solve this using a **single-pass Greedy Frontier scan** tracking `maxReach` (the farthest index reachable so far) in **$O(N)$ time** and **$O(1)$ auxiliary space**.
+**Crucial Requirement:** A memoized top-down or bottom-up 1D DP checks every reachable landing spot from each index, which is $O(N^2)$ in the worst case (plain recursion without memoization is exponential). Instead, solve this using a **single-pass Greedy Frontier scan** tracking `maxReach` (the farthest index reachable so far) in **$O(N)$ time** and **$O(1)$ auxiliary space**.
 
 **Examples**
 

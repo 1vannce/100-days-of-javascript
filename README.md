@@ -112,6 +112,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 086 | Assign Cookies                                          | `day-086` | ✅ Completed |
 | 087 | Lemonade Change                                         | `day-087` | ✅ Completed |
 | 088 | Jump Game                                               | `day-088` | ✅ Completed |
+| 089 | Jump Game II                                            | `day-089` | ✅ Completed |
 
 ## How to Run a Solution
 

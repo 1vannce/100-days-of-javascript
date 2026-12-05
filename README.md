@@ -115,6 +115,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 089 | Jump Game II                                            | `day-089` | ✅ Completed |
 | 090 | Gas Station                                             | `day-090` | ✅ Completed |
 | 091 | Merge Intervals                                         | `day-091` | ✅ Completed |
+| 092 | Insert Interval                                         | `day-092` | ✅ Completed |
 
 ## How to Run a Solution
 

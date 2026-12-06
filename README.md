@@ -116,6 +116,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 090 | Gas Station                                             | `day-090` | ✅ Completed |
 | 091 | Merge Intervals                                         | `day-091` | ✅ Completed |
 | 092 | Insert Interval                                         | `day-092` | ✅ Completed |
+| 093 | Non-overlapping Intervals                               | `day-093` | ✅ Completed |
 
 ## How to Run a Solution
 

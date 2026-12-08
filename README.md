@@ -118,6 +118,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 092 | Insert Interval                                         | `day-092` | ✅ Completed |
 | 093 | Non-overlapping Intervals                               | `day-093` | ✅ Completed |
 | 094 | Minimum Number of Arrows to Burst Balloons              | `day-094` | ✅ Completed |
+| 095 | Task Scheduler                                          | `day-095` | ✅ Completed |
 
 ## How to Run a Solution
 

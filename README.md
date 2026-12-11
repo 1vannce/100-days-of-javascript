@@ -120,6 +120,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 094 | Minimum Number of Arrows to Burst Balloons              | `day-094` | ✅ Completed |
 | 095 | Task Scheduler                                          | `day-095` | ✅ Completed |
 | 096 | Single Number                                           | `day-096` | ✅ Completed |
+| 098 | Implement Trie (Prefix Tree)                            | `day-098` | ✅ Completed |
 
 ## How to Run a Solution
 

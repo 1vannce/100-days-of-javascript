@@ -121,6 +121,7 @@ As new days are added, follow the same pattern (`day-002`, `day-003`, ...).
 | 095 | Task Scheduler                                          | `day-095` | ✅ Completed |
 | 096 | Single Number                                           | `day-096` | ✅ Completed |
 | 098 | Implement Trie (Prefix Tree)                            | `day-098` | ✅ Completed |
+| 099 | Word Search II                                          | `day-099` | ✅ Completed |
 
 ## How to Run a Solution
 

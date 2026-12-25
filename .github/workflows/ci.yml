@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A new push to a PR stops its older run.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      # Catches syntax errors, crashes, and endless loops. It does not judge the answers.
+      - name: Run every solution
+        run: |
+          failed=0
+          for file in day-*/solution.js; do
+            if ! timeout 10 node "$file" > output.txt 2>&1; then
+              echo "::error file=$file::$file did not finish cleanly"
+              tail -n 20 output.txt
+              failed=1
+            fi
+          done
+          exit $failed

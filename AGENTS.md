@@ -19,7 +19,8 @@
 - Never write, complete, or fix a `solution.js` unless the user explicitly asks for the solution in that message. Otherwise give hints only.
 - Do not edit `day-xxx/` or an existing day folder unless asked.
 - Do not commit to `main`. Work on a branch and open a pull request from it.
+- Name branches `<type>/<short-slug>` with a Conventional Commits type, for example `feat/day-101`. Never start one with `claude/` or another tool name, also in a cloud session that suggests one.
 
 ## Verification
 - Before handing off: run `node day-NNN/solution.js` for each day you touched and read the test case output.
-- CI also runs: nothing. The repo has no CI.
+- CI also runs every `solution.js` on each pull request. It catches crashes, not wrong answers.
